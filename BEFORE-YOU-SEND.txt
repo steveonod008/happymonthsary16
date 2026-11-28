@@ -1,0 +1,11 @@
+BEFORE YOU SEND IT  (everything to edit is in the "EDIT ME" block at the top of each file)
+
+1. letter.js  - her name, your name, the date, and the letter paragraphs ([brackets] = replace them).
+                voiceFile: put your recording here as voice.mp3 (same folder as index.html).
+2. gifts.js   - startDate: the day you got together, as YYYY-MM-DD (counter stays hidden until set).
+                messages: what the cat says when she pets it (your inside jokes).
+3. music.js   - your own song: save it as music.mp3 next to index.html (or change the file name in music.js).
+                No file = the original generated music plays.
+4. Test it: open index.html, click the envelope, pet the cat, check the counter.
+5. Make a link: go to app.netlify.com/drop and drag this whole folder onto the page.
+   Keep the "sounds" folder inside it. Send her the link it gives you.
